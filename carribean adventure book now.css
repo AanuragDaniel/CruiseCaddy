@@ -1,0 +1,39 @@
+/* Graph Figures */
+.graph-figure {
+    margin: 25px auto;
+    text-align: center;
+}
+
+.graph-figure img {
+    width: 80%;
+    max-width: 450px;
+    border-radius: 10px;
+    border: 3px solid #1a75ff;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.graph-figure img:hover {
+    transform: scale(1.05);
+}
+
+.graph-figure figcaption {
+    margin-top: 8px;
+    font-style: italic;
+    color: #444;
+}
+
+/* Campus Node Styling */
+.campus-details li {
+    margin: 8px 0;
+    padding: 10px;
+    border-left: 4px solid #1a75ff;
+    background-color: #f2f6ff;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.campus-details li:hover {
+    background-color: #dbe9ff;
+    transform: translateX(6px);
+}
